@@ -1,6 +1,6 @@
 import React from 'react';
-import { ArrowLeft, CheckCircle2, MessageCircle, Phone, ShieldCheck } from 'lucide-react';
-import { PHONE_DISPLAY, PHONE_NUMBER, WHATSAPP_URL } from '../constants';
+import { ArrowLeft, CheckCircle2, MessageCircle, ShieldCheck } from 'lucide-react';
+import { WHATSAPP_URL } from '../constants';
 import { Button } from './ui/Button';
 import { Footer } from './Footer';
 
@@ -54,10 +54,7 @@ export const SitelinkPage: React.FC<SitelinkPageProps> = ({ page }) => {
                   <MessageCircle size={20} />
                   Falar agora no WhatsApp
                 </Button>
-                <Button href={`tel:${PHONE_NUMBER}`} variant="outline" className="gap-2">
-                  <Phone size={20} />
-                  {PHONE_DISPLAY}
-                </Button>
+
               </div>
             </div>
 

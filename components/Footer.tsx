@@ -1,6 +1,6 @@
 import React from 'react';
-import { MessageCircle, Phone, Shield } from 'lucide-react';
-import { PHONE_DISPLAY, PHONE_NUMBER, WHATSAPP_DISPLAY, WHATSAPP_URL } from '../constants';
+import { MessageCircle, Shield } from 'lucide-react';
+import { WHATSAPP_DISPLAY, WHATSAPP_URL } from '../constants';
 
 export const Footer: React.FC = () => {
   return (
@@ -21,13 +21,6 @@ export const Footer: React.FC = () => {
             >
               <MessageCircle size={16} aria-hidden="true" />
               WhatsApp: {WHATSAPP_DISPLAY}
-            </a>
-            <a
-              href={`tel:${PHONE_NUMBER}`}
-              className="inline-flex items-center gap-2 text-teal-400 transition-colors hover:text-teal-300"
-            >
-              <Phone size={16} aria-hidden="true" />
-              Telefone: {PHONE_DISPLAY}
             </a>
           </div>
         </div>

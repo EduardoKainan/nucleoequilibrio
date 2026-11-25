@@ -1,11 +1,9 @@
 import React from 'react';
-import { HERO_CONTENT, WHATSAPP_URL, PHONE_NUMBER } from '../constants';
+import { HERO_CONTENT, WHATSAPP_URL } from '../constants';
 import { Button } from './ui/Button';
-import { MessageCircle, Phone } from 'lucide-react';
+import { MessageCircle } from 'lucide-react';
 
 export const Hero: React.FC = () => {
-  const phoneUrl = `tel:${PHONE_NUMBER}`;
-
   return (
     <section id="hero" className="home-hero-pattern">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-12 md:grid-cols-[1.08fr_0.92fr] md:px-8 md:py-12 lg:min-h-[35rem]">
@@ -25,14 +23,6 @@ export const Hero: React.FC = () => {
             >
               <MessageCircle size={20} aria-hidden="true" />
               {HERO_CONTENT.cta}
-            </Button>
-            <Button
-              href={phoneUrl}
-              variant="outline"
-              className="home-hero-secondary min-h-12 w-full gap-2 px-6 py-2.5 text-base font-semibold sm:w-auto"
-            >
-              <Phone size={19} aria-hidden="true" />
-              {HERO_CONTENT.ctaPhone}
             </Button>
           </div>
         </div>

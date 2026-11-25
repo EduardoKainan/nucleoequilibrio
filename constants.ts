@@ -3,8 +3,6 @@ import { Brain, Heart, Activity, Ban, Baby, FileCheck, Ambulance } from 'lucide-
 export const WHATSAPP_NUMBER = "5538997397138";
 export const WHATSAPP_DISPLAY = "38 997397138";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
-export const PHONE_NUMBER = "553498833906";
-export const PHONE_DISPLAY = "34 9883-3906";
 
 export const NAV_LINKS = [
   { label: 'Início', href: '#hero' },
@@ -18,7 +16,6 @@ export const HERO_CONTENT = {
   headline: "A família não precisa enfrentar tudo sem orientação.",
   subheadline: "Conheça opções de atendimento particular em unidades parceiras, com profissionais experientes e possibilidades de cuidado intensivo. Converse com a equipe para entender a estrutura, a disponibilidade e os próximos passos para cada contexto.",
   cta: "Conversar com um especialista",
-  ctaPhone: "Ligar agora"
 };
 
 export const INTRO_CONTENT = {
